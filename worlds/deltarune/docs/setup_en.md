@@ -119,7 +119,7 @@ Open your patched DELTARUNE version and choose `Change connection info` to input
 You can also copy/paste `host:port` directly into the host slot.
 
 > [!IMPORTANT]
-> If you are connecting to a host *other* than archipelago.gg, or are using Linux, you will need to use the Proxy, as listed in the next step. Connecting to hosts other than archipelago.gg will hopefullly be supported better in a future update.
+> If you are using Linux, you will need to use the Proxy, as listed in the next step. Connecting to hosts other than archipelago.gg will hopefullly be supported better in a future update.
 
 <img width="639" height="494" alt="image" src="https://github.com/user-attachments/assets/2f06bf7c-f3e5-44df-9acc-17e9b4a8b1c1" />
 
@@ -129,7 +129,7 @@ Not required, but you can also open the DELTARUNE Client in the Archipelago Laun
 
 ### Proxy
 
-Linux users require the usage of a proxy as well as people using private hosts, though **it can be used by anyone who's having difficulties connecting in-game**. Start the Archipelago Deltarune Client, then connect to the room and use the command `/proxy`. You should now be able to connect with the window method with `localhost` for host and `1225` as port.
+Linux users require the usage of the proxy, though **it can be used by anyone who's having difficulties connecting in-game**. Start the Archipelago Deltarune Client, then connect to the room and use the command `/proxy`. You should now be able to connect with the window method with `localhost` for host and `1225` as port.
 
 <img width="638" height="477" alt="image" src="https://github.com/user-attachments/assets/8f99a79d-be22-4abb-afc2-ca64a628e189" />
 
