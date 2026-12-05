@@ -14,6 +14,11 @@
 - Universal Tracker APWorld from the [UT Releases Page](https://github.com/FarisTheAncient/Archipelago/releases)
 - [Archipelago Visual Tracker for DELTARUNE](https://github.com/SylvieSpark/Deltarune-AVT-Tracker) made by SylvieSpark and hotelPneumario (Sadly this only supports up to Chapter 5's Garden as of right now.)
 
+# PLEASE PLEASE PLEASE READ THE Q&A
+
+> [!IMPORTANT]
+> READ THE [Q&A](https://github.com/theemeraldsword85/DELTARUNEAP/blob/main/worlds/deltarune/docs/en_DELTARUNE.md) PLEASE I'M BEGGING YOU READ THE [Q&A](https://github.com/theemeraldsword85/DELTARUNEAP/blob/main/worlds/deltarune/docs/en_DELTARUNE.md)!!! DO IT!!! PLEASE IT WILL MAKE THINGS MAKE SENSE!!!!!!!!
+
 ## Create your YAML
 
 Your YAML file is the settings of your Archipelago world.
@@ -103,6 +108,11 @@ Inside this folder, run the DELTARUNE application.
 You'll know you patched the game correctly if you get this screen.
 
 <img width="638" height="493.5" alt="image" src="https://github.com/user-attachments/assets/93b00107-9e57-483c-8edc-e831ee761fb6" />
+
+## By the way...
+
+> [!NOTE]
+> Have you read the [Q&A](https://github.com/theemeraldsword85/DELTARUNEAP/blob/main/worlds/deltarune/docs/en_DELTARUNE.md)? I've heard it's really cool!
 
 ## Hosting
 
