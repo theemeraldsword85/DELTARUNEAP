@@ -40,7 +40,10 @@ Download the mod from [GameBanana](https://gamebanana.com/mods/699556) with eith
 
 <img width="670" height="222" alt="image" src="https://github.com/user-attachments/assets/b2686ca9-68d3-4f78-806a-7d1fcf1f887d" />
 
-2. Download the bsdiff files from the mod [Releases Page](https://github.com/Tenebrosful/DeltaruneAP-mod/releases) (it's the .zip that says "bsdiff" at the end).
+2. Download the bsdiff files from the [Mod Releases Page](https://github.com/Tenebrosful/DeltaruneAP-mod/releases), **NOT Gamebanana**.
+
+> [!IMPORTANT]
+> Make sure the .zip says "bsdiff" at the end. If you see "xdelta" or "csx", it will not work.
 
 <img width="1190" height="253" alt="Screenshot 2026-08-30 170645" src="https://github.com/user-attachments/assets/c8af3a7d-0b74-4117-87ba-6d991edb0537" />
 
@@ -54,17 +57,15 @@ Download the mod from [GameBanana](https://gamebanana.com/mods/699556) with eith
 
 4. Move the `DELTARUNE_PATCH` folder to the root of Archipelago folder.
 
-<img width="693" height="680" alt="image" src="https://github.com/user-attachments/assets/e41b1fb9-2ddf-4de4-96fa-77066625e58c" />
-
 If you don't know where that is, you can find your Archipelago folder by clicking `Browse Files` in your Archipelago launcher.
 
-<img width="795" height="287" alt="image" src="https://github.com/user-attachments/assets/fda6c8de-be13-4066-8be0-b0fc64b99fcc" />
+<img width="693" height="680" alt="image" src="https://github.com/user-attachments/assets/e41b1fb9-2ddf-4de4-96fa-77066625e58c" />
 
 5. **Restart the Archipelago Launcher** (Or start the launcher if it's not open yet)
 
 <img width="815" height="108" alt="image" src="https://github.com/user-attachments/assets/efced590-006a-4439-8f77-a60f06889ae3" />
 
-6. Start the DELTARUNE client from your Archipelago folder or the Archipelago app.
+6. Start the DELTARUNE client from the Archipelago app.
    
 <img width="801" height="244" alt="image" src="https://github.com/user-attachments/assets/f44823ed-4dae-4361-a2e2-d29e21c9c519" />
 
@@ -117,20 +118,36 @@ Open your patched DELTARUNE version and choose `Change connection info` to input
 
 You can also copy/paste `host:port` directly into the host slot.
 
+> [!IMPORTANT]
+> If you are connecting to a host *other* than archipelago.gg, or are using Linux, you will need to use the Proxy, as listed in the next step. Connecting to hosts other than archipelago.gg will hopefullly be supported better in a future update.
+
 <img width="639" height="494" alt="image" src="https://github.com/user-attachments/assets/2f06bf7c-f3e5-44df-9acc-17e9b4a8b1c1" />
 
 If you want to change the preview items color, it's configurable by switching menu with left/right arrow key.
 
 Not required, but you can also open the DELTARUNE Client in the Archipelago Launcher to use Text commands. You can also use Universal Tracker features if you have the tracker APWorld installed.
 
-### Linux Proxy
+### Proxy
 
-Linux users require the usage of a proxy, though **it can be used by anyone who's having difficulties connecting in-game**. Start the Archipelago Deltarune Client, then connect to the room and use the command `/linux_proxy`. You should now be able to connect with the window method with `localhost` for host and `1225` as port.
+Linux users require the usage of a proxy as well as people using private hosts, though **it can be used by anyone who's having difficulties connecting in-game**. Start the Archipelago Deltarune Client, then connect to the room and use the command `/proxy`. You should now be able to connect with the window method with `localhost` for host and `1225` as port.
 
 <img width="638" height="477" alt="image" src="https://github.com/user-attachments/assets/8f99a79d-be22-4abb-afc2-ca64a628e189" />
 
-**On Steam (via Proton)**: This assumes the game is in a Steam Library folder.  Right-click DELTARUNE, go to `Manage -> Browse Local Files`. Go up the directories to the `steamapps` folder, open `compatdata/1671210` (1671210 is the "magic number" for
+### How to Find Save Data (Not required)
+
+If you just want to clear save data, open up the DELTARUNE Client on the Archipelago Launcher and type the command `/delete_saves`. This doesn't work on linux because of course it doesn't, and you'll have to find it manually.
+
+> [!NOTE]
+> You don't have to clear save data each time you play. Each time you join a new Multiworld, you will be given a fresh save folder, with all other saves also intact. You only really need to delete save files if you're worried about space.
+
+**Windows** Press `Win + R` to open the Run window. Type in `%LOCALAPPDATA%` to go to your local app data folder, and find the folder named `DELTARUNEAP`. Alternatively, go to `C:\Users\[username]\AppData\Local\DELTARUNEAP`.
+
+**Linux, On Steam (via Proton)**: This assumes the game is in a Steam Library folder.  Right-click DELTARUNE, go to `Manage -> Browse Local Files`. Go up the directories to the `steamapps` folder, open `compatdata/1671210` (1671210 is the "magic number" for
 DELTARUNE in Steam). Save data from here is at `/pfx/drive_c/users/steamuser/AppData/Local/DELTARUNE`.
 
-**Through WINE directly**: This depends on the prefix used. If it is default, then the save data is located at
+**Linux, Through WINE directly**: This depends on the prefix used. If it is default, then the save data is located at
 `/home/USERNAME/.wine/drive_c/users/USERNAME/AppData/Local/DELTARUNE`.
+
+You will potentially see a lot of folders with random numbers (Or you may only see one or two). These are formatted like `[Multiworld Seed]_[Team Number]_[Slot Number]`. If you, reasonably, have no idea what your multiworld seed is, look for the date you probably initially joined the Multiworld at.
+
+Inside are your actual save files, listed as `filech[chapter number]_[save slot minus 1]` So, the first save slot of chapter 1 will be `filech1_0`, or the third slot of chapter 4 will be `filech4_2`, etc.
