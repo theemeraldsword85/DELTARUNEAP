@@ -191,7 +191,6 @@ def create_regions(world: "DeltaruneWorld"):
         # Require you to being able to spare spamton
         mansion_lobby_main_route.connect(
             spamton_shop,
-            rule=CanReachRegion(Regions.ch2_cyber_city_spamton_fight),
         )
         mansion_lobby_main_route.connect(
             mansion_main_route,
@@ -280,6 +279,7 @@ def create_regions(world: "DeltaruneWorld"):
         )
 
         cyber_city.connect(
+            thornring,
             get_entrance_name(cyber_city, thornring, "Side B"),
             rule=have_noelle,
         )
