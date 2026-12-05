@@ -299,6 +299,7 @@ class RecruitsSanity(Toggle):
 
     (Forced enabled if All recruits is selected.)
     (If you choose Side B, specifically the recruits in Cyber City will be force disabled.)
+    (As a reminder, Losing Recruits no longer prevents you from gaining recruits, and in fact may be in logic to progress.)
     """
 
     display_name = "Recruits Sanity"
