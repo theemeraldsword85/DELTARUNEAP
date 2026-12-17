@@ -76,11 +76,11 @@ class ShuffleOST(Toggle):
     THE BACKGROUND MUSIC WILL BE UNLIKE HOW YOU RECALL IT.
 
     (Just a basic music randomizer.)
-    (Will likely not include things like the rhythm games or the Sweet Cap'n Cakes fight.)
-    (Also, expect things like multiple soundtracks overlapping. This isn't a bug, it's just how the game is programmed.)
+    (Does not include things dependant on the music, such as the rhythm games and the Sweet Cap'n Cakes fight.)
+    (Make sure to check out the OST Shuffle Options Menu in game!)
     """
 
-    display_name = "[BETA] Shuffle OST"
+    display_name = "Shuffle OST"
     default = 0
 
 
@@ -867,7 +867,7 @@ class SpeedrunGlitchesAsLogic(Toggle):
 
     (All reasonable glitches will now be in logic.)
     (This includes: Wrong Warp, Bagel Overflow, interaction slide, etc.)
-    (This doesn't includes: ARMS)
+    (This doesn't include: ARMS)
     (This will also add locations that can be obtained with Singapore Wrong Warp in chapter 2 Side B.)
     (Do not forget to have multiple saves to keep access to earlier events that may not happen anymore if the plot value updates.)
     (Reminder that Bagel Overflow was re-implemented.)
@@ -883,7 +883,7 @@ class NoHitAsLogic(Choice):
     SHOULD YOU HAVE NO CHARACTERS AVAILABLE, TAKING NO DAMAGE WILL BE EXPECTED.
 
     (As mentioned, upon going into a battle/overworld dodging sequence, you still get one hit to live if no one currently in your party is unlocked.)
-    (With this option on, fights or sections that are possible by simply dodging long enough is now in logic.)
+    (With this option on, fights or sections that are possible by simply dodging long enough are now in logic.)
     (None: No-hitting will never be in logic. We do recommend turning on at least easy because this severly restricts item placements.)
     (Easy: Ch1 Lancer Spade Brigade, First Lancer, Susie vs. Lancer, Tropical Starwalker Pink Coin, Ch4 Knight Climb, Ch4 Annoying Dog)
     (Hard: Mike fight, Ch2 Rouxls Fight, Aqua, Mansion Basement Teacup Ride)
