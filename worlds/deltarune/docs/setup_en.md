@@ -29,7 +29,8 @@ After setting your options to your liking, you can generate a Multiworld by foll
 
 ## Installation
 
-**Remember that DELTARUNEAP will not affect your base DELTARUNE saves. DELTARUNEAP has a separate save folder for each slot you play as, meaning you can play multiple multiworld at once or even multiple slots in the same multiworld.**
+> [!NOTE]
+> **Remember that DELTARUNEAP will not affect your base DELTARUNE saves. DELTARUNEAP has a separate save folder for each slot you play as, meaning you can play multiple multiworld at once or even multiple slots in the same multiworld.**
 
 The game mod can either be installed through a Mod Loader or by using the Archipelago client.
 
@@ -41,18 +42,18 @@ Download the mod from [GameBanana](https://gamebanana.com/mods/699556) with eith
 
 ### OR Patching the game with the Archipelago DELTARUNE Client
 
-1. Download the APWorld and place it into archipelago/custom_worlds (Double clicking the APWorld will also work!)
+### 1. Download the APWorld and place it into archipelago/custom_worlds (Double clicking the APWorld will also work!)
 
 <img width="670" height="222" alt="image" src="https://github.com/user-attachments/assets/b2686ca9-68d3-4f78-806a-7d1fcf1f887d" />
 
-2. Download the bsdiff files from the [Mod Releases Page](https://github.com/Tenebrosful/DeltaruneAP-mod/releases), **NOT Gamebanana**.
+### 2. Download the bsdiff files from the [Mod Releases Page](https://github.com/Tenebrosful/DeltaruneAP-mod/releases), **NOT Gamebanana**.
 
 > [!IMPORTANT]
 > Make sure the .zip says "bsdiff" at the end. If you see "xdelta" or "csx", it will not work.
 
 <img width="1190" height="253" alt="Screenshot 2026-08-30 170645" src="https://github.com/user-attachments/assets/c8af3a7d-0b74-4117-87ba-6d991edb0537" />
 
-3. Unzip the folder and rename it to `DELTARUNE_PATCH`
+### 3. Unzip the folder and rename it to `DELTARUNE_PATCH`
 
 <img width="540" height="176" alt="image" src="https://github.com/user-attachments/assets/dd9dd1b3-bc21-4640-9581-dc1b42d4cd53" />
 
@@ -60,24 +61,26 @@ Download the mod from [GameBanana](https://gamebanana.com/mods/699556) with eith
 
 <img width="631" height="69" alt="image" src="https://github.com/user-attachments/assets/4117efbb-1259-4b6a-81e1-c0cfa8f350a5" />
 
-4. Move the `DELTARUNE_PATCH` folder to the root of Archipelago folder.
+### 4. Move the `DELTARUNE_PATCH` folder to the root of Archipelago folder.
 
 If you don't know where that is, you can find your Archipelago folder by clicking `Browse Files` in your Archipelago launcher.
 
 <img width="693" height="680" alt="image" src="https://github.com/user-attachments/assets/e41b1fb9-2ddf-4de4-96fa-77066625e58c" />
 
-5. **Restart the Archipelago Launcher** (Or start the launcher if it's not open yet)
+### 5. Restart the Archipelago Launcher
+(Or start the launcher if it's not open yet)
 
 <img width="815" height="108" alt="image" src="https://github.com/user-attachments/assets/efced590-006a-4439-8f77-a60f06889ae3" />
 
-6. Start the DELTARUNE client from the Archipelago app.
+### 6. Start the DELTARUNE client from the Archipelago app.
    
 <img width="801" height="244" alt="image" src="https://github.com/user-attachments/assets/f44823ed-4dae-4361-a2e2-d29e21c9c519" />
 
 <img width="802" height="631" alt="image" src="https://github.com/user-attachments/assets/d01efa7b-8340-4e31-b1a3-3ac37fda9b99" />
 
 
-7. If your game is installed on your `C:` drive through Steam, you can type `/auto_patch steaminstall` word for word or if it's a downloaded depot `/auto_patch steamdepot` (`/auto_patch linux` or `/auto_patch linuxdepot` for linux) at the bottom of the client. **If this works, you can skip straight to step 8.**
+### 7. Patching the game with `/auto_patch`
+If your game is installed on your `C:` drive through Steam, you can type `/auto_patch steaminstall` word for word or if it's a downloaded depot `/auto_patch steamdepot` (`/auto_patch linux` or `/auto_patch linuxdepot` for linux) at the bottom of the client. **If this works, you can skip straight to step 8.**
 
 <img width="799" height="115" alt="image" src="https://github.com/user-attachments/assets/adc8e601-4aa9-461f-9a2d-e424db0fb0c8" />
 
@@ -91,13 +94,15 @@ If your game isn't installed on your `C:` drive, or if it's not working for some
 
 <img width="802" height="122" alt="Screenshot 2026-08-24 021609" src="https://github.com/user-attachments/assets/71b12631-a79f-4633-9bad-7f4a6e5ed871" />
 
-8. Enter the command and wait for it to patch. **This process is resource intensive, so don't freak out if it stops responding. Just be patient!**
+### 8. Enter the command and wait for it to patch. 
+**This process is resource intensive, so don't freak out if it stops responding. Just be patient!**
 
 <img width="802" height="632" alt="image" src="https://github.com/user-attachments/assets/263f0f1e-b12c-4a59-934b-d09ed2d3e101" />
 
 <img width="802" height="629" alt="image" src="https://github.com/user-attachments/assets/c99eadea-d26e-4613-9a70-2324e5cac9f1" />
 
-9. Next, go to your Archipelago folder. If everything goes according to plan, you will see a folder called `DELTARUNE`.
+### 9. Go to your Archipelago folder. 
+If everything goes according to plan, you will see a folder called `DELTARUNE`.
 
 <img width="604" height="96" alt="image" src="https://github.com/user-attachments/assets/aebde2aa-86f0-4761-8768-aee1c2690f96" />
 
@@ -126,10 +131,10 @@ If you're not doing a solo multiworld you must upload it to the [Archipelago upl
 
 Open your patched DELTARUNE version and choose `Change connection info` to input your host, port, slot and (if applicable) password.
 
-You can also copy/paste `host:port` directly into the host slot.
+You can also copy-paste `host:port` directly into the host slot.
 
 > [!IMPORTANT]
-> If you are using Linux, you will need to use the Proxy, as listed in the next step. Connecting to hosts other than archipelago.gg will hopefullly be supported better in a future update.
+> If you are using **Linux** or are using an unsecure private host (typically any host other than archipelago.gg, though your mileage may vary) you will need to use the **Proxy**, as listed in the next step. Connecting to unsecure hosts will hopefully be supported better in a future update.
 
 <img width="639" height="494" alt="image" src="https://github.com/user-attachments/assets/2f06bf7c-f3e5-44df-9acc-17e9b4a8b1c1" />
 
@@ -137,9 +142,9 @@ If you want to change the preview items color, it's configurable by switching me
 
 Not required, but you can also open the DELTARUNE Client in the Archipelago Launcher to use Text commands. You can also use Universal Tracker features if you have the tracker APWorld installed.
 
-### Proxy
+## Proxy
 
-Linux users require the usage of the proxy, though **it can be used by anyone who's having difficulties connecting in-game**. Start the Archipelago Deltarune Client, then connect to the room and use the command `/proxy`. You should now be able to connect with the window method with `localhost` for host and `1225` as port.
+Linux users and those using unsecure private hosts require the usage of the proxy, though **it can be used by anyone who's having difficulties connecting in-game**. Start the Archipelago Deltarune Client, then connect to the room and use the command `/proxy`. You should now be able to connect with the window method with `localhost` for host and `1225` as port.
 
 <img width="638" height="477" alt="image" src="https://github.com/user-attachments/assets/8f99a79d-be22-4abb-afc2-ca64a628e189" />
 
