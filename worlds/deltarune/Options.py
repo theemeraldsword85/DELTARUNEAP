@@ -76,7 +76,7 @@ class ShuffleOST(Toggle):
     THE BACKGROUND MUSIC WILL BE UNLIKE HOW YOU RECALL IT.
 
     (Just a basic music randomizer.)
-    (Does not include things like the rhythm games or the Sweet Cap'n Cakes fight.)
+    (Does not include things dependant on the music, such as the rhythm games and the Sweet Cap'n Cakes fight.)
     (Make sure to check out the OST Shuffle Options Menu in game!)
     """
 
