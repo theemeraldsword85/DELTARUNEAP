@@ -884,7 +884,7 @@ class NoHitAsLogic(Choice):
 
     (As mentioned, upon going into a battle/overworld dodging sequence, you still get one hit to live if no one currently in your party is unlocked.)
     (With this option on, fights or sections that are possible by simply dodging long enough is now in logic.)
-    (None: No-hitting will never be in logic. We do recommend turning on at least easy because this severly restricts item placements.)
+    (None: No-hitting will never be in logic. We do recommend turning on at least easy because this severely restricts item placements.)
     (Easy: Ch1 Lancer Spade Brigade, First Lancer, Susie vs. Lancer, Tropical Starwalker Pink Coin, Ch4 Knight Climb, Ch4 Annoying Dog)
     (Hard: Mike fight, Ch2 Rouxls Fight, Aqua, Mansion Basement Teacup Ride)
     (Extreme: Hammer of Justice, Shadow Mantle Holder)
