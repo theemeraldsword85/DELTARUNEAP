@@ -12,7 +12,7 @@
 ## HIGHLY Recommended Software
 
 - Universal Tracker APWorld from the [UT Releases Page](https://github.com/FarisTheAncient/Archipelago/releases)
-- [Archipelago Visual Tracker for DELTARUNE](https://github.com/SylvieSpark/Deltarune-AVT-Tracker) made by SylvieSpark and hotelPneumario (Sadly this only supports up to Chapter 5's Garden as of right now.)
+- [Archipelago Visual Tracker for DELTARUNE](https://github.com/SylvieSpark/Deltarune-AVT-Tracker) made by SylvieSpark and hotelPneumario
 
 # PLEASE PLEASE PLEASE READ THE Q&A
 
