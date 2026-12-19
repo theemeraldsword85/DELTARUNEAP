@@ -180,6 +180,8 @@ class ItemIDs(IntEnum):
     compliment_list_yellow = 11022
     compliment_list_green = 11023
 
+    dogcheck = 11111 # one --> wan (japanese dog sound)
+
     amber_card = 20001
     dice_brace = 20002
     pink_ribbon = 20003
@@ -507,6 +509,7 @@ items = {
     ItemIDs.bromider: "Bromide R",
     ItemIDs.petalfeather: "PetalFeather",
     ItemIDs.bromidef: "Bromide F",
+    ItemIDs.dogcheck: "Dogcheck",
     ItemIDs.netskiehat: "NetskieHat",
     ItemIDs.sethspecs: "SethSpecs",
     ItemIDs.yellowhat: "YellowHat",

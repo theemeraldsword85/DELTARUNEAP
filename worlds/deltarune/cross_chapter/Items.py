@@ -57,6 +57,11 @@ cross_chapter_items = [
         ItemClassification.trap,
         groups=[ItemGroups.traps],
     ),
+    ItemData(
+        ItemIDs.dogcheck,
+        ItemClassification.trap,
+        groups=[ItemGroups.traps],
+    ),
     # The rest
     ItemData(ItemIDs.smile, ItemClassification.filler),
     ItemData(
