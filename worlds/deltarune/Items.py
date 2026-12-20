@@ -434,6 +434,7 @@ items = {
     ItemIDs.rhapsotea: "Rhapsotea",
     ItemIDs.scarlixir: "Scarlixir",
     ItemIDs.bittertear: "BitterTear",
+    ItemIDs.waferguard: "Waferguard",
     ItemIDs.mysticband: "MysticBand",
     ItemIDs.powerband: "PowerBand",
     ItemIDs.princessrbn: "PrincessRBN",

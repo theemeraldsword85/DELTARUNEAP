@@ -12,7 +12,7 @@
 ## HIGHLY Recommended Software
 
 - Universal Tracker APWorld from the [UT Releases Page](https://github.com/FarisTheAncient/Archipelago/releases)
-- [Archipelago Visual Tracker for DELTARUNE](https://github.com/SylvieSpark/Deltarune-AVT-Tracker) made by SylvieSpark and hotelPneumario (Sadly this only supports up to Chapter 5's Garden as of right now.)
+- [Archipelago Visual Tracker for DELTARUNE](https://github.com/SylvieSpark/Deltarune-AVT-Tracker) made by SylvieSpark and hotelPneumario
 
 # PLEASE PLEASE PLEASE READ THE Q&A
 
@@ -25,7 +25,7 @@ Your YAML file is the settings of your Archipelago world.
 
 Using `Generate Template Options` you can find the default YAML and other presets in `<Archipelago folder Path>\Players\Templates` which you can edit to your liking. You can also use the `Option Creator` in the Archipelago Launcher but be warned that using `Options Generator` will make it harder to read some of the option descriptions. Otherwise, it works great.
 
-After setting your options to your liking, you can generate a Multiworld by following the [Archipelago Setup](https://archipelago.gg/tutorial/Archipelago/setup_en).
+After setting your options to your liking, you can generate a Multiworld by following the [Archipelago Setup](https://archipelago.gg/tutorial/Archipelago/setup_en) for "On your local installation."
 
 ## Installation
 

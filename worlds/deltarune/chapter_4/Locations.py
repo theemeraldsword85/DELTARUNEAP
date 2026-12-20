@@ -16,6 +16,10 @@ if TYPE_CHECKING:
 chapter4_locations = {
     Regions.ch4_castle_town: [
         LocationData(
+            LocationIDs.ch4_tv_world_fountain_sealed,
+            group=LocationGroups.chapter4,
+        ),
+        LocationData(
             LocationIDs.ch4_castle_town_top_chef_gift,
             group=LocationGroups.chapter4,
         ),

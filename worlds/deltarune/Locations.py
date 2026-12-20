@@ -86,9 +86,9 @@ class LocationIDs(IntEnum):
     ch2_cyber_city_chest_guarded_by_virovirokun = 64
     ch2_cyber_city_purchase_mannequin = 65
     ch2_cyber_city_annoying_dog = 66
-    ch2_cyber_city_man = 67
+    ch2_cyber_city_man = 67 # 67 Lmao 
     ch2_cyber_city_cheese_maze_chest = 68
-    ch2_cyber_city_trash_can_3 = 69
+    ch2_cyber_city_trash_can_3 = 69 # 69 BAHAHAHA 
     ch2_music_shop_1 = 70
     ch2_music_shop_2 = 71
     ch2_music_shop_3 = 72
@@ -275,7 +275,6 @@ class LocationIDs(IntEnum):
     ch1_recruit_rudinn = 255
     ch3_board_1_z_rank = 256
     ch3_board_2_z_rank = 257
-
     ch5_castle_town_top_chef_gift = 258
     cc_castle_town_monarchrbn_fusion = 259
     cc_castle_town_truetie_fusion = 260
@@ -305,7 +304,6 @@ class LocationIDs(IntEnum):
     ch5_dark_garden_aquas_gift = 284
     ch5_dark_garden_end_of_garden_warp_door = 285
     ch5_dark_garden_near_shrine_warp_door = 286
-    # past this point all locations require petal feather
     ch5_garden_hopschef_gift = 287
     ch5_garden_pink_coin_near_tropical_starwalker = 288
     ch5_dark_garden_pink_coin_above_shrine = 289
@@ -439,6 +437,7 @@ class LocationIDs(IntEnum):
     cc_rock_video_4rd_sanctuary_A_hard = 417
     cc_rock_video_4rd_sanctuary_S_hard = 418
     cc_rock_video_4rd_sanctuary_T_hard = 419
+    ch4_tv_world_fountain_sealed = 420 # 420 teehee 
 
     # Lost recruits
     ch2_lost_werewire = 1049
@@ -776,7 +775,7 @@ locations = {
     LocationIDs.ch3_green_room_warp_door: "CH3: Green Room - Warp Door",
     LocationIDs.ch3_tv_world_entrance_warp_door: "CH3: TV World - Entrance Warp Door",
     LocationIDs.ch3_tv_world_goulden_sam_warp_door: "CH3: TV World - Goulden Sam Warp Door",
-    LocationIDs.ch3_fountain_sealed: "CH3: TV World - Fountain Sealed",
+    LocationIDs.ch3_fountain_sealed: "CH3: Chapter Complete",
     LocationIDs.ch4_castle_town_lanino_elnina_challenge: "CH4: Castle Town - Lanino&Elnina Challenge",
     LocationIDs.ch4_castle_town_top_chef_gift: "CH4: Castle Town - Top Chef Gift",
     LocationIDs.ch4_dark_sanctuary_jockington_prophecy_chest: "CH4: Dark Sanctuary - Jockington Prophecy Chest",
@@ -941,6 +940,7 @@ locations = {
     LocationIDs.ch5_lost_shinobeetle: "CH5: Lost Shinobeetle",
     LocationIDs.ch5_lost_terakota: "CH5: Lost Terakota",
     LocationIDs.ch5_weird_route_sinking: "CH5: Side B Complete",
+    LocationIDs.ch4_tv_world_fountain_sealed: "CH4: TV World - Fountain Sealed", # Yes, this in Chapter 4, it's the intro
 }
 
 

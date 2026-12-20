@@ -29,6 +29,7 @@ chapter4_items = [
     ItemData(ItemIDs.bittertear, ItemClassification.filler, groups=[ItemGroups.healing_item]),
     ItemData(ItemIDs.spincake, ItemClassification.filler, groups=[ItemGroups.healing_item]),
     ItemData(ItemIDs.tensiongem, ItemClassification.filler, groups=[ItemGroups.tension_items]),
+    ItemData(ItemIDs.waferguard, ItemClassification.filler, groups=[ItemGroups.armors]),
     ItemData(
         ItemIDs.absorbax, ItemClassification.useful, groups=[ItemGroups.weapons, ItemGroups.susie_weapons], amount=1
     ),
