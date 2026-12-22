@@ -52,7 +52,7 @@ class OptionsCreatorReminder(Choice): # Yeah, I can't believe we need this eithe
     
     CONTEMPLATE THE TEXT ACCORDINGLY AND MAKE YOUR CHOICE.
 
-    (If you editing this with notepad or something instead of Options Creator, you can ignore the above.)
+    (If you're editing this with notepad or something instead of Options Creator, you can ignore the above.)
     (Also a reminder to read the Q&A listed on the GitHub Releases page! It provides futher insight on options/game changes.)
     """
 
@@ -76,11 +76,12 @@ class ShuffleOST(Toggle):
     THE BACKGROUND MUSIC WILL BE UNLIKE HOW YOU RECALL IT.
 
     (Just a basic music randomizer.)
-    (Does not include things dependant on the music, such as the rhythm games and the Sweet Cap'n Cakes fight.)
-    (Make sure to check out the OST Shuffle Options Menu in game!)
+    (Includes moments where music does not effect gameplay, such as the Cliffs background, or does so very little, such as the Queen's Mansion paintings.)
+    (Does not include moments where the gameplay greatly depends on the music, such as the rhythm games and the Sweet Cap'n Cakes fight.)
+    (Make sure to check out the OST Shuffle Options Menu in game! It has some more options not tied to your YAML.)
     """
 
-    display_name = "Shuffle OST"
+    display_name = "OST Shuffle"
     default = 0
 
 
