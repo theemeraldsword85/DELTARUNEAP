@@ -42,7 +42,7 @@ from worlds.deltarune.LogicHelper import (
     randomized_chapters,
     weird_route,
 )
-from worlds.deltarune.OSTRandomizer import randomizeOST, randomizeOSTnongerson
+from worlds.deltarune.OSTRandomizer import randomizeOST
 from worlds.deltarune.Options import (
     ChosenRoute,
     DeltaruneOptions,
@@ -375,9 +375,8 @@ class DeltaruneWorld(World):
         else:
             self.fill_chapter_included_array()
 
-            self.randomized["ost"] = randomizeOST(self)
-
-            self.randomized["nongerson_ost"] = randomizeOSTnongerson(self)
+            self.randomized["ost"] = randomizeOST(self, None)
+            self.randomized["nongerson_ost"] = randomizeOST(self, "nongerson")
 
             validate_options(self)
 
