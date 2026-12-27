@@ -115,7 +115,7 @@ In Chapter 2, it's right below the Cyber Field Warp door.
 
 In Chapter 4, it's to the left of the Old Man's study.
 
-In Chapter 5, Flowery will supply you with one if you lose a battle or when reach the End of the Garden.
+In Chapter 5, Flowery will supply you with one if you lose a battle or when you reach the End of the Garden.
 
 ### Secret/Shadow Crystal Bosses
 
@@ -160,9 +160,8 @@ The DELTARUNE Client fully supports Universal Tracker. You can use the Tracker t
 
 The following commands are only available when using the DELTARUNE Client to play with Archipelago.
 
-- `/resync` Manually trigger a resync.
 - `/auto_patch` Patch the game automatically.
-- `/patch` Patch the game. Only use this command if `/auto_patch` fails.
-- `/linux_proxy` Use this to create a proxy between the Archipelago Server and your game.
 - `/delete_saves` Delete all archipelago saves and caches.
 - `/inspect_datastore` Inspect the contents of your datastore.
+- `/patch` Patch the game. Only use this command if `/auto_patch` fails.
+- `/proxy` Use this to create a proxy between the Archipelago Server and your game.
