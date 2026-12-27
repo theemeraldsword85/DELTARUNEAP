@@ -101,7 +101,7 @@ You can also replay any board at any time with a new Pippins in the green room.
 
 Make sure to get the extra ranks during the boards (Extra Moss, Extra Key, etc.)!
 
-All of the sword route/original games are available at any time, even if you don't do them right when you're supposed to. So, if you skip the first one and beat board 2, when you start up the original game it will still throw you into the board 1 version instead of the board 2 version. After completing the board 1 or 2 versions, simply leave and re-enter the room to play the next one (given that you have progressed to the point that they are normally available).
+The sword route/original games will be available at any time, even if you don't do them right when you're supposed to. So, if you skip the first one and beat board 2, when you start up the original game it will still throw you into the board 1 version instead of the board 2 version. After completing the board 1 or 2 versions, simply leave and re-enter the room to play the next one (given that you have progressed to the point that they are normally available).
 
 ### Chapter 4
 
