@@ -155,7 +155,7 @@ If you just want to clear save data, open up the DELTARUNE Client on the Archipe
 > [!NOTE]
 > You don't have to clear save data each time you play. Each time you join a new Multiworld, you will be given a fresh save folder, with all other saves also intact. You only really need to delete save files if you're worried about space.
 
-**Windows** Press `Win + R` to open the Run window. Type in `%LOCALAPPDATA%` to go to your local app data folder, and find the folder named `DELTARUNEAP`. Alternatively, go to `C:\Users\[username]\AppData\Local\DELTARUNEAP`.
+**Windows**: Press `Win + R` to open the Run window. Type in `%LOCALAPPDATA%` to go to your local app data folder, and find the folder named `DELTARUNEAP`. Alternatively, go to `C:\Users\[username]\AppData\Local\DELTARUNEAP`.
 
 **Linux, On Steam (via Proton)**: This assumes the game is in a Steam Library folder.  Right-click DELTARUNE, go to `Manage -> Browse Local Files`. Go up the directories to the `steamapps` folder, open `compatdata/1671210` (1671210 is the "magic number" for
 DELTARUNE in Steam). Save data from here is at `/pfx/drive_c/users/steamuser/AppData/Local/DELTARUNE`.
@@ -163,6 +163,6 @@ DELTARUNE in Steam). Save data from here is at `/pfx/drive_c/users/steamuser/App
 **Linux, Through WINE directly**: This depends on the prefix used. If it is default, then the save data is located at
 `/home/USERNAME/.wine/drive_c/users/USERNAME/AppData/Local/DELTARUNE`.
 
-You will potentially see a lot of folders with random numbers (Or you may only see one or two). These are formatted like `[Multiworld Seed]_[Team Number]_[Slot Number]`. If you, reasonably, have no idea what your multiworld seed is, look for the date you probably initially joined the Multiworld at.
+**After finding the folder**: You will potentially see a lot of folders with random numbers (Or you may only see one or two). These are formatted like `[Multiworld Seed]_[Team Number]_[Slot Number]`. If you, reasonably, have no idea what your multiworld seed is, look for the date you probably initially joined the Multiworld at.
 
 Inside are your actual save files, listed as `filech[chapter number]_[save slot minus 1]` So, the first save slot of chapter 1 will be `filech1_0`, or the third slot of chapter 4 will be `filech4_2`, etc.
