@@ -887,7 +887,7 @@ class NoHitAsLogic(Choice):
     (With this option on, fights or sections that are possible by simply dodging long enough are now in logic.)
     (None: No-hitting will never be in logic. We do recommend turning on at least easy because this severely restricts item placements.)
     (Easy: Ch1 Lancer Spade Brigade, First Lancer, Susie vs. Lancer, Tropical Starwalker Pink Coin, Ch4 Knight Climb, Ch4 Annoying Dog)
-    (Hard: Mike fight, Ch2 Rouxls Fight, Aqua, Mansion Basement Teacup Ride)
+    (Hard: Mike fight, Ch2 Rouxls Fight, Aqua, All Ch5 Bullet Patterns before the Cliffs Shop, Mansion Basement Teacup Ride)
     (Extreme: Hammer of Justice, Shadow Mantle Holder)
     (Remember, Hammer of Justice without Susie also requires doing the extra attacks to gain stars.)
     **(ONLY TURN THIS TO ON IF YOU ARE EXTREMELY SKILLED AT THE GAME.)**

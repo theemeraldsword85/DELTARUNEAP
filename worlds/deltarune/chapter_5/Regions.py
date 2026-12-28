@@ -53,6 +53,7 @@ def create_regions(world: "DeltaruneWorld"):
         dark_garden_petal_feather = Region(Regions.ch5_dark_garden_petal_feather, world.player, world.multiworld)
         cliffs = Region(Regions.ch5_cliffs, world.player, world.multiworld)
         pinks_shop = Region(Regions.ch5_pinks_shop, world.player, world.multiworld)
+        cliffs_post_shop = Region(Regions.ch5_cliffs_post_shop, world.player, world.multiworld)
         flower_castle = Region(Regions.ch5_flower_castle, world.player, world.multiworld)
         vending_machine = Region(Regions.ch5_vending_machine, world.player, world.multiworld)
         castle_west = Region(Regions.ch5_castle_west, world.player, world.multiworld)
@@ -74,6 +75,7 @@ def create_regions(world: "DeltaruneWorld"):
             dark_garden_petal_feather,
             cliffs,
             pinks_shop,
+            cliffs_post_shop,
             flower_castle,
             vending_machine,
             castle_west,
@@ -95,7 +97,9 @@ def create_regions(world: "DeltaruneWorld"):
 
         castle_town.connect(garden_no_character_required)
 
-        garden_no_character_required.connect(garden, rule=have_kris_susie_or_ralsei)
+        garden_no_character_required.connect(garden,
+            rule=have_kris_susie_or_ralsei | (Has(items[ItemIDs.petalfeather]) | Has(items[ItemIDs.progressive_ch5_area_unlock], 1))
+        )
 
         garden.connect(greens_cafe)
 
@@ -118,7 +122,11 @@ def create_regions(world: "DeltaruneWorld"):
 
         cliffs.connect(pinks_shop)
 
-        cliffs.connect(flower_castle)
+        cliffs.connect(cliffs_post_shop,
+            rule=have_kris_susie_or_ralsei
+        )
+
+        cliffs_post_shop.connect(flower_castle)
 
         flower_castle.connect(vending_machine)
 
