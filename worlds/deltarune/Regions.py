@@ -104,6 +104,7 @@ class Regions(StrEnum):
     ch5_dark_garden_petal_feather = "CH5: Dark Garden (PetalFeather Required)"
     ch5_cliffs = "CH5: Cliffs"
     ch5_pinks_shop = "CH5: Pink's Shop"
+    ch5_cliffs_post_shop = "CH5: Cliffs Post-Shop"
     ch5_flower_castle = "CH5: Flower Castle"
     ch5_vending_machine = "CH5: Vending Machine"
     ch5_castle_west = "CH5: Castle West"

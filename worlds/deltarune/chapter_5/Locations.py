@@ -153,7 +153,15 @@ chapter5_locations = {
     ],
     Regions.ch5_cliffs: [
         LocationData(
-            id=LocationIDs.ch5_cliffs_chest_near_climbing_vines,
+            id=LocationIDs.ch5_cliffs_first_climb_warp_door,
+            group=LocationGroups.chapter5,
+        ),
+        LocationData(
+            id=LocationIDs.ch5_cliffs_pink_coin_by_rising_vine,
+            group=LocationGroups.chapter5,
+        ),
+        LocationData(
+            id=LocationIDs.ch5_cliffs_pink_coin_under_falling_water,
             group=LocationGroups.chapter5,
         ),
         LocationData(
@@ -161,7 +169,33 @@ chapter5_locations = {
             group=LocationGroups.chapter5,
         ),
         LocationData(
-            id=LocationIDs.ch5_cliffs_first_climb_warp_door,
+            id=LocationIDs.ch5_cliffs_shop_warp_door,
+            group=LocationGroups.chapter5,
+        ),
+        LocationData(
+            id=LocationIDs.ch5_recruit_shi,
+            should_be_included=include_recruits,
+            group=LocationGroups.chapter5,
+        ),
+        LocationData(
+            id=LocationIDs.ch5_lost_leafling,
+            should_be_included=include_lose_recruits,
+            group=LocationGroups.chapter5,
+        ),
+        LocationData(
+            id=LocationIDs.ch5_recruit_leafling,
+            should_be_included=include_recruits,
+            group=LocationGroups.chapter5,
+        ),
+        LocationData(
+            id=LocationIDs.ch5_lost_shi,
+            should_be_included=include_lose_recruits,
+            group=LocationGroups.chapter5,
+        ),
+    ],
+    Regions.ch5_cliffs_post_shop: [
+        LocationData(
+            id=LocationIDs.ch5_cliffs_chest_near_climbing_vines,
             group=LocationGroups.chapter5,
         ),
         LocationData(
@@ -177,14 +211,6 @@ chapter5_locations = {
             group=LocationGroups.chapter5,
         ),
         LocationData(
-            id=LocationIDs.ch5_cliffs_pink_coin_by_rising_vine,
-            group=LocationGroups.chapter5,
-        ),
-        LocationData(
-            id=LocationIDs.ch5_cliffs_pink_coin_under_falling_water,
-            group=LocationGroups.chapter5,
-        ),
-        LocationData(
             id=LocationIDs.ch5_cliffs_running_challenge_pink_coin,
             group=LocationGroups.chapter5,
         ),
@@ -193,36 +219,12 @@ chapter5_locations = {
             group=LocationGroups.chapter5,
         ),
         LocationData(
-            id=LocationIDs.ch5_cliffs_shop_warp_door,
-            group=LocationGroups.chapter5,
-        ),
-        LocationData(
-            id=LocationIDs.ch5_recruit_shi,
-            should_be_included=include_recruits,
-            group=LocationGroups.chapter5,
-        ),
-        LocationData(
             id=LocationIDs.ch5_recruit_kawkaw,
             should_be_included=include_recruits,
             group=LocationGroups.chapter5,
         ),
         LocationData(
-            id=LocationIDs.ch5_recruit_leafling,
-            should_be_included=include_recruits,
-            group=LocationGroups.chapter5,
-        ),
-        LocationData(
-            id=LocationIDs.ch5_lost_shi,
-            should_be_included=include_lose_recruits,
-            group=LocationGroups.chapter5,
-        ),
-        LocationData(
             id=LocationIDs.ch5_lost_kawkaw,
-            should_be_included=include_lose_recruits,
-            group=LocationGroups.chapter5,
-        ),
-        LocationData(
-            id=LocationIDs.ch5_lost_leafling,
             should_be_included=include_lose_recruits,
             group=LocationGroups.chapter5,
         ),
