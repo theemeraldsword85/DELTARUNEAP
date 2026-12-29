@@ -36,11 +36,11 @@ The game mod can either be installed through a Mod Loader or by using the Archip
 
 You can also patch your game with DeltaPatcher if you would like, though we recommend the other options since they are easier.
 
-### Patching the game with a Mod Loader
+## Patching the game with a Mod Loader
 
 Download the mod from [GameBanana](https://gamebanana.com/mods/699556) with either G3M or DeltaMod (We recommend using the xdelta version as it patches in 6 seconds versus csx that patches in like 2 minutes.)
 
-### OR Patching the game with the Archipelago DELTARUNE Client (Does not work with Mac)
+## OR Patching the game with the Archipelago DELTARUNE Client (Does not work with Mac)
 
 ### 1. Download the APWorld and place it into archipelago/custom_worlds (Double clicking the APWorld will also work!)
 
