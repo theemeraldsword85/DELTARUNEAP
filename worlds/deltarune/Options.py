@@ -93,7 +93,7 @@ class UnnerfPinkTwinRibbon(Toggle):
     """
     THE PINK AND THE TWIN RIBBONS WILL NOT BE DOWNGRADED PAST THE SECOND CHAPTER.
 
-    (If you don't know, the pink/twin ribbon gets nerfed hard if you equip a second one in chapter 3+.)
+    (If you don't know, the pink/twin ribbon gets nerfed hard in chapter 3+.)
     (Though, keep in mind it was definitely nerfed for a reason. Equipping these ribbons all at once make some battles a cakewalk.)
     """
 
