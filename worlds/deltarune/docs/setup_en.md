@@ -84,13 +84,13 @@ If your game is installed on your `C:` drive through Steam, you can type `/auto_
 
 <img width="799" height="115" alt="image" src="https://github.com/user-attachments/assets/adc8e601-4aa9-461f-9a2d-e424db0fb0c8" />
 
-If your game isn't installed on your `C:` drive, or if it's not working for some reason (like if you're on Mac), you'll need to paste the file path into the client instead. You can easily find the directory by opening the DELTARUNE directory through Steam by right-clicking DELTARUNE in your library and selecting `Manage > Browse local files`. Then, you can see the directory you need at the top of the window. 
+If your game isn't installed on your `C:` drive, or if it's not working for some reason, you'll need to paste the file path into the client instead. You can easily find the directory by opening the DELTARUNE directory through Steam by right-clicking DELTARUNE in your library and selecting `Manage > Browse local files`. Then, you can see the directory you need at the top of the window. 
 
 <img width="490" height="215" alt="image" src="https://github.com/user-attachments/assets/69383d3a-9b69-4df8-a5b1-45021a8e6e65" />
 
 <img width="720" height="382" alt="image" src="https://github.com/user-attachments/assets/69557b6c-38fe-4ec6-a380-8367fe9c60e4" />
 
- Paste the directory in the previous instruction, like `/auto_patch [directory]`. Obviously don't put the square brackets `[]` inside the command.
+ Paste the directory from the previous instruction like `/auto_patch [directory]`. Obviously don't put the square brackets `[]` inside the command.
 
 <img width="802" height="122" alt="Screenshot 2026-08-24 021609" src="https://github.com/user-attachments/assets/71b12631-a79f-4633-9bad-7f4a6e5ed871" />
 
