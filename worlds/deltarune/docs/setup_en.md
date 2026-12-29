@@ -84,7 +84,7 @@ If your game is installed on your `C:` drive through Steam, you can type `/auto_
 
 <img width="799" height="115" alt="image" src="https://github.com/user-attachments/assets/adc8e601-4aa9-461f-9a2d-e424db0fb0c8" />
 
-If your game isn't installed on your `C:` drive, or if it's not working for some reason, you'll need to paste the file path into the client instead. You can easily find the directory by opening the DELTARUNE directory through Steam by right-clicking DELTARUNE in your library and selecting `Manage > Browse local files`. Then, you can see the directory you need at the top of the window. 
+If your game isn't installed on your `C:` drive, or if it's not working for some reason, you'll need to paste the file path into the client instead. You can easily find the directory through Steam by right-clicking DELTARUNE in your library and selecting `Manage > Browse local files`. Then, you can see the directory you need at the top of the window. 
 
 <img width="490" height="215" alt="image" src="https://github.com/user-attachments/assets/69383d3a-9b69-4df8-a5b1-45021a8e6e65" />
 
@@ -144,7 +144,7 @@ Not required, but you can also open the DELTARUNE Client in the Archipelago Laun
 
 ## Proxy
 
-Linux users and those using unsecure private hosts require the usage of the proxy, though **it can be used by anyone who's having difficulties connecting in-game**. Start the Archipelago Deltarune Client, then connect to the room and use the command `/proxy`. You should now be able to connect with the window method with `localhost` for host and `1225` as port.
+Linux users and those using unsecure private hosts require the usage of the proxy, though **it can be used by anyone who's having difficulties connecting in-game**. Start the Archipelago Deltarune Client, then connect to the room and use the command `/proxy`. You should now be able to connect in-game with `localhost` for host and `1225` as port.
 
 <img width="638" height="477" alt="image" src="https://github.com/user-attachments/assets/8f99a79d-be22-4abb-afc2-ca64a628e189" />
 
