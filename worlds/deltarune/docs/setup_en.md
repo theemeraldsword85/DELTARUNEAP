@@ -21,7 +21,7 @@
 
 ## Create your YAML
 
-Your YAML file is the settings of your Archipelago world.
+Your YAML file is the settings of your Archipelago world. If you see anything called Options, It's referring to this file.
 
 Using `Generate Template Options` you can find the default YAML and other presets in `<Archipelago folder Path>\Players\Templates` which you can edit to your liking. You can also use the `Option Creator` in the Archipelago Launcher but be warned that using `Options Generator` will make it harder to read some of the option descriptions. Otherwise, it works great.
 
