@@ -102,7 +102,7 @@
   {
     "name": "Manual",
     "type": "consumable",
-    "img": "images/items/manual.png"
+    "img": "images/items/default.png"
   },
   {
     "name": "BrokenCake",
