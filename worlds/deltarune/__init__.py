@@ -610,7 +610,6 @@ class DeltaruneWorld(World):
             chosen: ItemData = next(
                 (item_data for item_data in item_pool if item_data.code == self.randomized["random_character"]), None
             )
-            item_pool.remove(chosen)
             self.multiworld.push_precollected(self.create_item(items[chosen.code]))
         else:
             # Do not start with random if Kris isn't randomized
@@ -659,8 +658,7 @@ class DeltaruneWorld(World):
             else:
                 item_id = self.item_name_to_id[item_name]
                 self.randomized["random_chapter"] = item_id
-
-            item_pool.remove(next((item_data for item_data in item_pool if item_data.code == item_id), None))
+                item_pool.remove(next((item_data for item_data in item_pool if item_data.code == item_id), None))
 
         self.multiworld.push_precollected(self.create_item(item_name))
 
