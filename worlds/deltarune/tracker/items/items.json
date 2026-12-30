@@ -1,0 +1,352 @@
+[
+  {
+    "name": "Kris",
+    "type": "toggle",
+    "img": "images/items/kris.png"
+  },
+  {
+    "name": "Susie",
+    "type": "toggle",
+    "img": "images/items/susie.png"
+  },
+  {
+    "name": "Ralsei",
+    "type": "toggle",
+    "img": "images/items/ralsei.png"
+  },
+  {
+    "name": "Noelle",
+    "type": "toggle",
+    "img": "images/items/noelle.png"
+  },
+  {
+    "name": "Progressive Kris Weapons",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Progressive Susie Weapons",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Progressive Ralsei Weapons",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Progressive Noelle Weapons",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "S/R/N-Action",
+    "type": "toggle",
+    "img": "images/items/act.png"
+  },
+  {
+    "name": "Susie can wear Ribbons",
+    "type": "toggle",
+    "img": "images/items/susieribbon.png"
+  },
+  {
+    "name": "Chapter 1 Unlock",
+    "type": "toggle",
+    "img": "images/items/ch1.png"
+  },
+  {
+    "name": "Chapter 2 Unlock",
+    "type": "toggle",
+    "img": "images/items/ch2.png"
+  },
+  {
+    "name": "Chapter 3 Unlock",
+    "type": "toggle",
+    "img": "images/items/ch3.png"
+  },
+  {
+    "name": "Chapter 4 Unlock",
+    "type": "toggle",
+    "img": "images/items/ch4.png"
+  },
+  {
+    "name": "Chapter 5 Unlock",
+    "type": "toggle",
+    "img": "images/items/ch5.png"
+  },
+  {
+    "name": "Progressive Ch1 Area Unlock",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Progressive Ch2 Area Unlock",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Progressive Ch3 Area Unlock",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Progressive Ch4 Area Unlock",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Progressive Ch5 Area Unlock",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Manual",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "BrokenCake",
+    "type": "toggle",
+    "img": "images/items/brokencake.png"
+  },
+  {
+    "name": "Top Cake",
+    "type": "toggle",
+    "img": "images/items/topcake.png"
+  },
+  {
+    "name": "Bake Sale Ticket",
+    "type": "toggle",
+    "img": "images/items/bakesaleticket.png"
+  },
+  {
+    "name": "Castle Key",
+    "type": "toggle",
+    "img": "images/items/castlekey.png"
+  },
+  {
+    "name": "Broken Key A",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Broken Key B",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Broken Key C",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "King-Shaped Key Piece",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Safety Vest",
+    "type": "toggle",
+    "img": "images/items/safetyvest.png"
+  },
+  {
+    "name": "Mansion Reservation",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "KeyGen",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "EmptyDisk",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "KeyGen 2 Segment",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Thornring",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Board 2 Cartridge",
+    "type": "toggle",
+    "img": "images/items/board2cartridge.png"
+  },
+  {
+    "name": "VIP Pass",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Odd Controller",
+    "type": "toggle",
+    "img": "images/items/oddcontroller.png"
+  },
+  {
+    "name": "ICE KEY",
+    "type": "toggle",
+    "img": "images/items/icekey.png"
+  },
+  {
+    "name": "SHELTER KEY",
+    "type": "toggle",
+    "img": "images/items/shelterkey.png"
+  },
+  {
+    "name": "TripTicket",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Remote Battery",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "ClaimbClaws",
+    "type": "toggle",
+    "img": "images/items/claimbclaws.png"
+  },
+  {
+    "name": "SheetMusic",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Combination Lock Digit",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "PetalFeather",
+    "type": "toggle",
+    "img": "images/items/petalfeather.png"
+  },
+  {
+    "name": "Yellow Compliment List",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Green Compliment List",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Jarona Lesson",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Pink Coin",
+    "type": "consumable",
+    "img": "images/items/pinkcoin.png"
+  },
+  {
+    "name": "MysteryKey",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Dark Burger",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Amber Card",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "IronShackle",
+    "type": "toggle",
+    "img": "images/items/ironshackle.png"
+  },
+  {
+    "name": "White Ribbon",
+    "type": "consumable",
+    "img": "images/items/whiteribbon.png"
+  },
+  {
+    "name": "Pink Ribbon",
+    "type": "consumable",
+    "img": "images/items/pinkribbon.png"
+  },
+  {
+    "name": "TensionBit",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "GlowWrist",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "FrayedBowtie",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "DogDollar",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "B.ShotBowtie",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "TVDinner",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "TVSlop",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Scarlixir",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "GoldWidow",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "MysticBand",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "PowerBand",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "ScarfMark",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "PrincessRBN",
+    "type": "toggle",
+    "img": "images/items/ribbon.png"
+  },
+  {
+    "name": "PureCrystal",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  }
+]

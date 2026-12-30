@@ -22,6 +22,7 @@ from worlds.deltarune.Items import (
     glitched_item_name,
     progressive_weapon_order,
 )
+from worlds.deltarune.tracker import item_tracker
 from worlds.deltarune.Goals import set_completion_goal
 from worlds.deltarune.LogicHelper import (
     all_chapter_unlocked,
@@ -224,6 +225,10 @@ class DeltaruneWorld(World):
         "map_page_setting_key": "{player}_{team}_current_location",
         "location_icon_coords": handle_player_icon_position,
         "location_setting_key": "{player}_{team}_current_location",
+        "item_page_items": "items/items.json",
+        "item_page_item_layouts": item_tracker,
+        "map_page_item_layouts_left": item_tracker,
+        # "map_page_item_layouts_bottom": item_tracker,
     }
     # endregion
 
@@ -602,24 +607,31 @@ class DeltaruneWorld(World):
         if not include_characters(self):
             return
 
-        # Do not start with random if Kris isn't randomized
-        if (
-            self.options.start_with_random_character.value == 1
-            and self.options.unlock_characters.value == UnlockCharacters.option_true
-        ):
-            characters = [
-                item for item in item_pool if ItemGroups.characters in item.groups and item.code != ItemIDs.noelle
-            ]
-
-            if len(characters) == 0:
-                logging.info(
-                    "[DELTARUNE] Failed to start with a random character because there is no character in item pool"
-                )
-                return
-
-            chosen = self.random.choice(characters)
-            item_pool.remove(chosen)
+        if "random_character" in self.randomized:
+            chosen: ItemData = next(
+                (item_data for item_data in item_pool if item_data.code == self.randomized["random_character"]), None
+            )
             self.multiworld.push_precollected(self.create_item(items[chosen.code]))
+        else:
+            # Do not start with random if Kris isn't randomized
+            if (
+                self.options.start_with_random_character.value == 1
+                and self.options.unlock_characters.value == UnlockCharacters.option_true
+            ):
+                characters = [
+                    item for item in item_pool if ItemGroups.characters in item.groups and item.code != ItemIDs.noelle
+                ]
+
+                if len(characters) == 0:
+                    logging.info(
+                        "[DELTARUNE] Failed to start with a random character because there is no character in item pool"
+                    )
+                    return
+
+                chosen = self.random.choice(characters)
+                self.randomized["random_character"] = chosen.code
+                item_pool.remove(chosen)
+                self.multiworld.push_precollected(self.create_item(items[chosen.code]))
 
     def handle_chapter_keys(self, item_pool: list[ItemData]):
         if all_chapter_unlocked(self):
@@ -641,8 +653,13 @@ class DeltaruneWorld(World):
         item_name = f"Chapter {starting_chapter} Unlock"
 
         if randomized_chapters(self):
-            item_id = self.item_name_to_id[item_name]
-            item_pool.remove(next((item_data for item_data in item_pool if item_data.code == item_id), None))
+            item_id = 0
+            if "random_chapter" in self.randomized:
+                item_id = self.randomized["random_chapter"]
+            else:
+                item_id = self.item_name_to_id[item_name]
+                self.randomized["random_chapter"] = item_id
+                item_pool.remove(next((item_data for item_data in item_pool if item_data.code == item_id), None))
 
         self.multiworld.push_precollected(self.create_item(item_name))
 
