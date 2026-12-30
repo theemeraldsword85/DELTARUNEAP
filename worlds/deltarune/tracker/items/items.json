@@ -247,7 +247,7 @@
   {
     "name": "Pink Coin",
     "type": "consumable",
-    "img": "images/items/default.png"
+    "img": "images/items/pinkcoin.png"
   },
   {
     "name": "MysteryKey",
