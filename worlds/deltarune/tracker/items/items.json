@@ -107,12 +107,12 @@
   {
     "name": "BrokenCake",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/brokencake.png"
   },
   {
     "name": "Top Cake",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/topcake.png"
   },
   {
     "name": "Bake Sale Ticket",
