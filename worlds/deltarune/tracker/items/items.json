@@ -47,7 +47,7 @@
   {
     "name": "Susie can wear Ribbons",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/susieribbon.png"
   },
   {
     "name": "Chapter 1 Unlock",
@@ -272,12 +272,12 @@
   {
     "name": "White Ribbon",
     "type": "consumable",
-    "img": "images/items/default.png"
+    "img": "images/items/whiteribbon.png"
   },
   {
     "name": "Pink Ribbon",
     "type": "consumable",
-    "img": "images/items/default.png"
+    "img": "images/items/pinkribbon.png"
   },
   {
     "name": "TensionBit",
@@ -342,7 +342,7 @@
   {
     "name": "PrincessRBN",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/ribbon.png"
   },
   {
     "name": "PureCrystal",
