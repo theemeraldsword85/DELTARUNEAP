@@ -122,7 +122,7 @@
   {
     "name": "Castle Key",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/castlekey.png"
   },
   {
     "name": "Broken Key A",
