@@ -601,22 +601,6 @@ class DeltaruneWorld(World):
         if not include_characters(self):
             return
 
-        # Do not start with random if Kris isn't randomized
-        if (
-            self.options.start_with_random_character.value == 1
-            and self.options.unlock_characters.value == UnlockCharacters.option_true
-        ):
-            characters = [
-                item for item in item_pool if ItemGroups.characters in item.groups and item.code != ItemIDs.noelle
-            ]
-
-            if len(characters) == 0:
-                logging.info(
-                    "[DELTARUNE] Failed to start with a random character because there is no character in item pool"
-                )
-                return
-
-            chosen = self.random.choice(characters)
         if "random_character" in self.randomized:
             chosen: ItemData = next(
                 (item_data for item_data in item_pool if item_data.code == self.randomized["random_character"]), None
