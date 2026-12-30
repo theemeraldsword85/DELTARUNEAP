@@ -102,7 +102,7 @@
   {
     "name": "Manual",
     "type": "consumable",
-    "img": "images/items/default.png"
+    "img": "images/items/manual.png"
   },
   {
     "name": "BrokenCake",
@@ -147,7 +147,7 @@
   {
     "name": "Safety Vest",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/safetyvest.png"
   },
   {
     "name": "Mansion Reservation",
