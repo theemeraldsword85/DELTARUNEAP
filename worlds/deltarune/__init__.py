@@ -648,7 +648,13 @@ class DeltaruneWorld(World):
         item_name = f"Chapter {starting_chapter} Unlock"
 
         if randomized_chapters(self):
-            item_id = self.item_name_to_id[item_name]
+            item_id = 0
+            if "random_chapter" in self.randomized:
+                item_id = self.randomized["random_chapter"]
+            else:
+                item_id = self.item_name_to_id[item_name]
+                self.randomized["random_chapter"] = item_id
+
             item_pool.remove(next((item_data for item_data in item_pool if item_data.code == item_id), None))
 
         self.multiworld.push_precollected(self.create_item(item_name))
