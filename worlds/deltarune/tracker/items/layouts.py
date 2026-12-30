@@ -80,5 +80,6 @@ item_tracker = [
             items[ItemIDs.pinkkey],
         ],
     },
+    {"name": "Fusion Ingredients", "items": ItemGroups.fusion_ingredient},
     {"name": "All Items", "items": "Everything"},
 ]

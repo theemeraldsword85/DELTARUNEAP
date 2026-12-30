@@ -253,5 +253,100 @@
     "name": "MysteryKey",
     "type": "toggle",
     "img": "images/items/default.png"
+  },
+  {
+    "name": "Dark Burger",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Amber Card",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "IronShackle",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "White Ribbon",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Pink Ribbon",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "TensionBit",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "GlowWrist",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "FrayedBowtie",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "DogDollar",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "B.ShotBowtie",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "TVDinner",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "TVSlop",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "Scarlixir",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "GoldWidow",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "MysticBand",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "PowerBand",
+    "type": "consumable",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "ScarfMark",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "PrincessRBN",
+    "type": "toggle",
+    "img": "images/items/default.png"
+  },
+  {
+    "name": "PureCrystal",
+    "type": "toggle",
+    "img": "images/items/default.png"
   }
 ]
