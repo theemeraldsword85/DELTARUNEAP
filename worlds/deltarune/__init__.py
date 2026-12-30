@@ -22,6 +22,7 @@ from worlds.deltarune.Items import (
     glitched_item_name,
     progressive_weapon_order,
 )
+from worlds.deltarune.tracker.items.layouts import item_tracker
 from worlds.deltarune.Goals import set_completion_goal
 from worlds.deltarune.LogicHelper import (
     all_chapter_unlocked,
@@ -224,6 +225,10 @@ class DeltaruneWorld(World):
         "map_page_setting_key": "{player}_{team}_current_location",
         "location_icon_coords": handle_player_icon_position,
         "location_setting_key": "{player}_{team}_current_location",
+        "item_page_items": "items/items.json",
+        "item_page_item_layouts": item_tracker,
+        "map_page_item_layouts_left": item_tracker,
+        # "map_page_item_layouts_bottom": item_tracker,
     }
     # endregion
 
