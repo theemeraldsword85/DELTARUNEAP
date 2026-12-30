@@ -15,6 +15,7 @@ item_tracker = [
             items[ItemIDs.progressive_noelle_weapons],
             items[ItemIDs.s_r_n_actions],
         ],
+        "cols": 10,
     },
     {
         "name": "Chapter 1",
@@ -29,6 +30,7 @@ item_tracker = [
             items[ItemIDs.brokencake],
             items[ItemIDs.top_cake],
         ],
+        "cols": 10,
     },
     {
         "name": "Chapter 2",
@@ -42,6 +44,7 @@ item_tracker = [
             items[ItemIDs.keygen_2_segment],
             items[ItemIDs.thornring],
         ],
+        "cols": 10,
     },
     {
         "name": "Chapter 3",
@@ -56,6 +59,7 @@ item_tracker = [
             items[ItemIDs.tripticket],
             items[ItemIDs.remote_battery],
         ],
+        "cols": 10,
     },
     {
         "name": "Chapter 4",
@@ -66,6 +70,7 @@ item_tracker = [
             items[ItemIDs.sheetmusic],
             items[ItemIDs.combination_lock_digit],
         ],
+        "cols": 10,
     },
     {
         "name": "Chapter 5",
@@ -79,7 +84,8 @@ item_tracker = [
             items[ItemIDs.pinkcoin],
             items[ItemIDs.pinkkey],
         ],
+        "cols": 10,
     },
-    {"name": "Fusion Ingredients", "items": ItemGroups.fusion_ingredient},
+    {"name": "Fusion Ingredients", "items": ItemGroups.fusion_ingredient, "cols": 10},
     {"name": "All Items", "items": "Everything"},
 ]
