@@ -177,7 +177,7 @@
   {
     "name": "Board 2 Cartridge",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/board2cartridge.png"
   },
   {
     "name": "VIP Pass",
