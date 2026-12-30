@@ -192,12 +192,12 @@
   {
     "name": "ICE KEY",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/icekey.png"
   },
   {
     "name": "SHELTER KEY",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/shelterkey.png"
   },
   {
     "name": "TripTicket",
