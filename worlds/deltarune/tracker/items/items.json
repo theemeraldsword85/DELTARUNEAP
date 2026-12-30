@@ -117,7 +117,7 @@
   {
     "name": "Bake Sale Ticket",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/bakesaleticket.png"
   },
   {
     "name": "Castle Key",
