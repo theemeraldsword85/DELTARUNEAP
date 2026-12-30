@@ -22,7 +22,7 @@ from worlds.deltarune.Items import (
     glitched_item_name,
     progressive_weapon_order,
 )
-from worlds.deltarune.tracker.items.layouts import item_tracker
+from worlds.deltarune.tracker import item_tracker
 from worlds.deltarune.Goals import set_completion_goal
 from worlds.deltarune.LogicHelper import (
     all_chapter_unlocked,
