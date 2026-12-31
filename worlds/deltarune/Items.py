@@ -92,7 +92,7 @@ class ItemIDs(IntEnum):
     tensionmax = 29
     revivedust = 30
     revivebrite = 31
-    spoison = 32
+    # nothing
     dogdollar = 33
     tvdinner = 34
     pipis = 35
@@ -138,7 +138,7 @@ class ItemIDs(IntEnum):
     # yellowshred = 10021
     # bootoil = 10022
     # redsplatter = 10023
-    bromider = 10024
+    # nothing
     petalfeather = 10025
     # perpbook = 10026
     # bluestring = 10027
@@ -149,7 +149,7 @@ class ItemIDs(IntEnum):
     claimbclaws = 10031
 
     pinkkey = 10032
-    bromidef = 10033
+    # nothing
 
     chapter_1_egg = 10950
     chapter_2_egg = 10951
@@ -179,8 +179,6 @@ class ItemIDs(IntEnum):
     pinkcoin = 11021
     compliment_list_yellow = 11022
     compliment_list_green = 11023
-
-    dogcheck = 11111 # one --> wan (japanese dog sound)
 
     amber_card = 20001
     dice_brace = 20002
@@ -321,7 +319,13 @@ class ItemIDs(IntEnum):
     flowerydollars_50 = 110050
     flowerydollars_100 = 110100
 
-    minus75percenthealth = 120000
+    spoison = 200032
+
+    bromider = 210024
+    bromidef = 210033
+
+    dogcheck = 250011 # one --> wan (japanese dog sound)
+    minus75percenthealth = 250075
 
 
 items = {
@@ -512,7 +516,6 @@ items = {
     ItemIDs.bromider: "Bromide R",
     ItemIDs.petalfeather: "PetalFeather",
     ItemIDs.bromidef: "Bromide F",
-    ItemIDs.dogcheck: "Dogcheck",
     ItemIDs.netskiehat: "NetskieHat",
     ItemIDs.sethspecs: "SethSpecs",
     ItemIDs.yellowhat: "YellowHat",
@@ -539,6 +542,7 @@ items = {
     ItemIDs.compliment_list_green: "Green Compliment List",
     ItemIDs.jarona_lesson: "Jarona Lesson",
     ItemIDs.susie_can_wear_ribbons: "Susie can wear Ribbons",
+    ItemIDs.dogcheck: "Dogcheck",
     ItemIDs.minus75percenthealth: "-75% Health Trap",
 }
 

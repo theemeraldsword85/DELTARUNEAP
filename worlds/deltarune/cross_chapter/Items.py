@@ -58,12 +58,12 @@ cross_chapter_items = [
         groups=[ItemGroups.traps],
     ),
     ItemData(
-        ItemIDs.dogcheck,
+        ItemIDs.minus75percenthealth,
         ItemClassification.trap,
         groups=[ItemGroups.traps],
     ),
     ItemData(
-        ItemIDs.minus75percenthealth,
+        ItemIDs.dogcheck,
         ItemClassification.trap,
         groups=[ItemGroups.traps],
     ),
