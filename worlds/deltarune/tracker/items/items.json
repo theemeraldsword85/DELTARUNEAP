@@ -127,22 +127,27 @@
   {
     "name": "Broken Key A",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/brokenkeya.png"
   },
   {
     "name": "Broken Key B",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/brokenkeyb.png"
   },
   {
     "name": "Broken Key C",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/brokenkeyc.png"
+  },
+  {
+    "name": "DoorKey",
+    "type": "toggle",
+    "img": "images/items/doorkey.png"
   },
   {
     "name": "King-Shaped Key Piece",
     "type": "consumable",
-    "img": "images/items/default.png"
+    "img": "images/items/kingshapedkingpiece.png"
   },
   {
     "name": "Safety Vest",
@@ -152,22 +157,22 @@
   {
     "name": "Mansion Reservation",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/mansionreservation.png"
   },
   {
     "name": "KeyGen",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/keygen.png"
   },
   {
     "name": "EmptyDisk",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/emptydisk.png"
   },
   {
     "name": "KeyGen 2 Segment",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/keygen2segment.png"
   },
   {
     "name": "Thornring",
@@ -182,7 +187,7 @@
   {
     "name": "VIP Pass",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/vippass.png"
   },
   {
     "name": "Odd Controller",
@@ -202,12 +207,12 @@
   {
     "name": "TripTicket",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/tripticket.png"
   },
   {
     "name": "Remote Battery",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/remotebattery.png"
   },
   {
     "name": "ClaimbClaws",
@@ -217,12 +222,12 @@
   {
     "name": "SheetMusic",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/sheetmusic.png"
   },
   {
     "name": "Combination Lock Digit",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/combinationlockdigit.png"
   },
   {
     "name": "PetalFeather",
@@ -232,17 +237,17 @@
   {
     "name": "Yellow Compliment List",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/yellowcomplist.png"
   },
   {
     "name": "Green Compliment List",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/greencomplist.png"
   },
   {
     "name": "Jarona Lesson",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/jaronalesson.png"
   },
   {
     "name": "Pink Coin",
@@ -252,7 +257,7 @@
   {
     "name": "MysteryKey",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/pinkkey.png"
   },
   {
     "name": "Dark Burger",
@@ -347,6 +352,6 @@
   {
     "name": "PureCrystal",
     "type": "toggle",
-    "img": "images/items/default.png"
+    "img": "images/items/purecrystal.png"
   }
 ]

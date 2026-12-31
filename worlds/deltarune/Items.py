@@ -321,6 +321,8 @@ class ItemIDs(IntEnum):
     flowerydollars_50 = 110050
     flowerydollars_100 = 110100
 
+    minus75percenthealth = 120000
+
 
 items = {
     ItemIDs.chapter_1_unlock: "Chapter 1 Unlock",
@@ -537,6 +539,7 @@ items = {
     ItemIDs.compliment_list_green: "Green Compliment List",
     ItemIDs.jarona_lesson: "Jarona Lesson",
     ItemIDs.susie_can_wear_ribbons: "Susie can wear Ribbons",
+    ItemIDs.minus75percenthealth: "-75% Health Trap",
 }
 
 progressive_weapon_order: dict[ItemGroups, list[ItemIDs]] = {
