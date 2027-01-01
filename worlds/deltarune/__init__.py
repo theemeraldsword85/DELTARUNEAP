@@ -380,7 +380,8 @@ class DeltaruneWorld(World):
         else:
             self.fill_chapter_included_array()
 
-            self.randomized["ost"] = randomizeOST(self)
+            self.randomized["ost"] = randomizeOST(self, None)
+            self.randomized["nongerson_ost"] = randomizeOST(self, "nongerson")
 
             validate_options(self)
 

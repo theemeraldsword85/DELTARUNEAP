@@ -1,4 +1,4 @@
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, Optional
 
 if TYPE_CHECKING:
     from . import DeltaruneWorld
@@ -213,17 +213,6 @@ ost_name = [
     "spamton_neo_after.ogg",
     "spamton_neo_meeting.ogg",
     "spamton_neo_mix_ex_wip.ogg",
-    "sound_battle_bg.ogg",
-    "statue_chord_basic.ogg",
-    "statue_level1.ogg",
-    "statue_level2.ogg",
-    "statue_level3.ogg",
-    "statue_level4.ogg",
-    "statue2_level1.ogg",
-    "statue2_level2.ogg",
-    "statue2_level3.ogg",
-    "statue2_level4.ogg",
-    "statue2_level5.ogg",
     "stealth.ogg",
     "susie_diner.ogg",
     "tenna_island.ogg",
@@ -247,15 +236,43 @@ ost_name = [
     "tv_world.ogg",
     "tvromance.ogg",
     "vs_susie.ogg",
+    "tenna_battle.ogg",
+    "ch3_karaoke_full.ogg",
+    "ch3_karaoke_no_guitar.ogg",
+    "rhythm_knockdown_combined.ogg",
+    "rhythm_knockdown_no_guit.ogg",
+    "4rd_sanctuary.ogg",
+    "4rd_sanctuary_noguit.ogg",
+    "tenna_battle_guitar.ogg",
+    "cyber.ogg",
+    "mansion.ogg",
+]
+
+ost_name_nongerson = [
+    "statue_chord_basic.ogg",
+    "statue_level1.ogg",
+    "statue_level2.ogg",
+    "statue_level3.ogg",
+    "statue_level4.ogg",
+    "statue2_level1.ogg",
+    "statue2_level2.ogg",
+    "statue2_level3.ogg",
+    "statue2_level4.ogg",
+    "statue2_level5.ogg",
 ]
 
 
-def randomizeOST(world: "DeltaruneWorld"):
+def randomizeOST(world: "DeltaruneWorld", shuffle_type: Optional[str]):
+    left_to_pick = ost_name.copy()
     randomized = {}
 
-    left_to_pick = ost_name.copy()
+    match shuffle_type:
+        case "nongerson":
+            chosen_list = ost_name_nongerson
+        case _:
+            chosen_list = ost_name
 
-    for ost in ost_name:
+    for ost in chosen_list:
         chosen = world.random.choice(left_to_pick)
         randomized[ost] = chosen
         left_to_pick.remove(chosen)
