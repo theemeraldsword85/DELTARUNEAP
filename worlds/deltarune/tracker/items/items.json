@@ -171,7 +171,7 @@
   },
   {
     "name": "KeyGen 2 Segment",
-    "type": "toggle",
+    "type": "consumable",
     "img": "images/items/keygen2segment.png"
   },
   {
@@ -211,7 +211,7 @@
   },
   {
     "name": "Remote Battery",
-    "type": "toggle",
+    "type": "consumable",
     "img": "images/items/remotebattery.png"
   },
   {
@@ -226,7 +226,7 @@
   },
   {
     "name": "Combination Lock Digit",
-    "type": "toggle",
+    "type": "consumable",
     "img": "images/items/combinationlockdigit.png"
   },
   {
@@ -246,7 +246,7 @@
   },
   {
     "name": "Jarona Lesson",
-    "type": "toggle",
+    "type": "consumable",
     "img": "images/items/jaronalesson.png"
   },
   {
